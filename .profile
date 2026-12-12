@@ -214,8 +214,6 @@ export S_TIME_FORMAT=ISO
 
 alias ic3='ionice -c 3'
 
-alias kw='date +"%V"'
-
 export ISO_8601_DATE_TIME="%Y-%m-%dT%H:%M:%S"
 
 export HISTTIMEFORMAT="%a ${ISO_8601_DATE_TIME} "

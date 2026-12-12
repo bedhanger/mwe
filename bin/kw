@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+python << EOM
+"""Print the current week's number."""
+
+from datetime import date
+
+this_weeks_number = date.today().isocalendar().week
+print(this_weeks_number)
+EOM
+
+# vim:filetype=python
