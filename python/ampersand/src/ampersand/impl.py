@@ -93,13 +93,18 @@ def main() -> None:
         with Ampersand(exec, 'import this') as python_statement:
             print(f"{python_statement}: List important reminder...")
 
+            with Ampersand(exec, 'from time import sleep; sleep(3)') as rest:
+                print(f"{rest}: Not doing much...")
+
             with Ampersand(eval, 'print(42)') as compact_function_call:
                 print(f"{compact_function_call}: Answer a question...")
 
                 # All of 'em now!
                 with Ampersand(print, 'Spam', 'Bacon', 'Eggs') as simple_function_call, \
                      Ampersand(exec, 'import this') as python_statement, \
+                     Ampersand(exec, 'from time import sleep; sleep(3)') as rest, \
                      Ampersand(eval, 'print(42)') as compact_function_call:
+                        print(f"{rest}: Not doing much...")
                         print(f"{compact_function_call}: Answer a question...")
                         print(f"{simple_function_call}: Schedule simple function call...")
                         print(f"{python_statement}: List important reminder...")
