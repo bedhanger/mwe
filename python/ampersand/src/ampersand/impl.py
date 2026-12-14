@@ -95,3 +95,11 @@ def main() -> None:
 
             with Ampersand(eval, 'print(42)') as compact_function_call:
                 print(f"{compact_function_call}: Answer a question...")
+
+                # All of 'em now!
+                with Ampersand(print, 'Spam', 'Bacon', 'Eggs') as simple_function_call, \
+                     Ampersand(exec, 'import this') as python_statement, \
+                     Ampersand(eval, 'print(42)') as compact_function_call:
+                        print(f"{compact_function_call}: Answer a question...")
+                        print(f"{simple_function_call}: Schedule simple function call...")
+                        print(f"{python_statement}: List important reminder...")
