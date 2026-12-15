@@ -1,6 +1,10 @@
+"""Sanity-check the invocation."""
+
 import sys
 from contextlib import redirect_stdout as cout
 from pathlib import PurePath
+
+# pylint: disable=broad-exception-caught
 
 try:
     from .impl import main

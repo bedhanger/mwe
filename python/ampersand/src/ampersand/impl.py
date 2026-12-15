@@ -55,7 +55,7 @@ class Ampersand:
         # Set up the machinery.
         self.subshell = concurrent.futures.InterpreterPoolExecutor
         self.worker_pool = self.subshell(max_workers=1)  # We need only one.
-        self.workload = None
+        self.workload: list = []
 
     def __enter__(self) -> Self:
         """Create job in background."""
@@ -84,7 +84,7 @@ class Ampersand:
         raise NotImplementedError(f"You cannot run \"{self.command}\" outwith a with statement")
 
 
-def main() -> None:
+def main() -> int:
     """The entry-point for the script."""
 
     with Ampersand(print, 'Spam', 'Bacon', 'Eggs') as simple_function_call:
@@ -104,7 +104,8 @@ def main() -> None:
                      Ampersand(exec, 'import this') as python_statement, \
                      Ampersand(exec, 'from time import sleep; sleep(3)') as rest, \
                      Ampersand(eval, 'print(42)') as compact_function_call:
-                        print(f"{rest}: Not doing much...")
-                        print(f"{compact_function_call}: Answer a question...")
-                        print(f"{simple_function_call}: Schedule simple function call...")
-                        print(f"{python_statement}: List important reminder...")
+                    print(f"{rest}: Not doing much...")
+                    print(f"{compact_function_call}: Answer a question...")
+                    print(f"{simple_function_call}: Schedule simple function call...")
+                    print(f"{python_statement}: List important reminder...")
+    return 0
