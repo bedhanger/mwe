@@ -61,9 +61,9 @@ class Ampersand:
             except ImportError:
                 try:
                     from concurrent.futures import ThreadPoolExecutor as subshell
-                except ImportError:
-                    _msg = "Broken Python installation detected; no exec framework found!"
-                    raise RuntimeError(_msg)
+                except ImportError as exc:
+                    _msg = "Unsuitable Python installation detected; no exec framework found!"
+                    raise RuntimeError(_msg) from exc
 
         self.subshell = subshell
         self.worker_pool = self.subshell(max_workers=1)  # We need only one.
