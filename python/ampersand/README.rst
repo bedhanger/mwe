@@ -50,7 +50,7 @@ It is recommended to carry out the build and install steps in a `venv
 <https://docs.python.org/3/library/venv.html>`_.  This is shown in an exemplary manner in the
 snipped above that deals with building from scratch.
 
-Once the packages is on PyPI, a pip-install should be sufficient.
+Once the package is on PyPI, a pip-install should be sufficient.
 
 The subshell
 ------------
