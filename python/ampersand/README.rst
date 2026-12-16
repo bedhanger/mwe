@@ -59,12 +59,13 @@ We rely heavily on the provisions of `concurrent.futures
 <https://docs.python.org/3/library/concurrent.futures.html>`_.
 
 It is preferably a `new Python interpreter
-<https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.InterpreterPoolExecutor>`_;
+<https://docs.python.org/3/library/concurrent.futures.html#interpreterpoolexecutor>`_;
 failing that, a `new ProcessPoolExecutor
-<https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor>`_;
+<https://docs.python.org/3/library/concurrent.futures.html#processpoolexecutor>`_;
 failing that, a `new ThreadPoolExecutor
-<https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor>`_;
-failing that, nothing and an error message.
+<https://docs.python.org/3/library/concurrent.futures.html#threadpoolexecutor>`_;
+failing that, nothing and an error message that suggests that your Python installation is either too
+old or broken.
 
 Running the tests
 -----------------
