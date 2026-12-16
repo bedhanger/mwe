@@ -67,8 +67,8 @@ failing that, a `new ThreadPoolExecutor
 failing that, nothing and an error message that suggests that your Python installation is either too
 old or broken.
 
-Running the tests
------------------
+Running the demo
+----------------
 
 .. code-block:: bash
 
