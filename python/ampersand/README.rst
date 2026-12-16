@@ -1,7 +1,7 @@
 ampersand
 =========
 
-Run a command in a subshell, asynchronously.
+Run a Python command in a subshell, asynchronously.
 
 Example usage
 -------------
