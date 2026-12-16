@@ -84,7 +84,7 @@ class Asleeps:
 
         return self
 
-    def __run__(self) -> Never:
+    def __call__(self) -> Never:
         raise NotImplementedError("No, you cannot call this directly, use a with statement!")
 
     def __exit__(self, exc_value, exc_type, traceback) -> bool:
