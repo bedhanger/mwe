@@ -53,7 +53,19 @@ class Ampersand:
             raise ValueError(f"\"{self.command}\" seems unsuitable as a command") from exc
 
         # Set up the machinery.
-        self.subshell = concurrent.futures.InterpreterPoolExecutor
+        try:
+            from concurrent.futures import InterpreterPoolExecutor as subshell
+        except ImportError:
+            try:
+                from concurrent.futures import ProcessPoolExecutor as subshell
+            except ImportError:
+                try:
+                    from concurrent.futures import ThreadPoolExecutor as subshell
+                except ImportError:
+                    _msg = "Broken Python installation detected; no exec framework found!"
+                    raise RuntimeError(_msg)
+
+        self.subshell = subshell
         self.worker_pool = self.subshell(max_workers=1)  # We need only one.
         self.workload: list = []
 
