@@ -19,7 +19,7 @@ Example usage
             with Ampersand(eval, 'print(42)') as compact_function_call:
                 print(f"{compact_function_call}: Answer a question...")
 
-See the ``main`` routine in `https://gitlab.com/bedhanger/mwe/-/blob/master/python/ampersand/src/ampersand/impl.py`_
+See the ``main`` routine in `<https://gitlab.com/bedhanger/mwe/-/blob/master/python/ampersand/src/ampersand/impl.py>`_
 for more.
 
 In the above, all statements will be run concurrently.
