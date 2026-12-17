@@ -14,7 +14,7 @@ license = "MIT"
 dependencies = []
 
 [project.scripts]
-ampersand = "subshell:ampersand:main"
+ampersand = "subshell.ampersand:main"
 
 [project.urls]
 Homepage = "https://gitlab.com/bedhanger/mwe/-/tree/master/python/subshell"
