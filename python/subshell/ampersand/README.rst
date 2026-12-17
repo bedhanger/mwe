@@ -8,7 +8,7 @@ Example usage
 
 .. code-block:: python
 
-    from ampersand import Ampersand
+    from subshell.ampersand import Ampersand
 
     with Ampersand(print, 'Spam', 'Bacon', 'Eggs') as simple_function_call:
         print(f"{simple_function_call}: Schedule simple function call...")
