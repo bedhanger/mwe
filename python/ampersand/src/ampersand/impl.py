@@ -3,7 +3,7 @@
 Instead of postfixing the command and its args with a &, we need to put the ampersand at a slightly
 different position, though.
 
-The subshell is a separate Python interpreter.
+The subshell is a separate Python interpreter, with some calculated elasticity.
 """
 
 import concurrent.futures
