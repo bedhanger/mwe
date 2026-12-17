@@ -1,5 +1,5 @@
-subshell.ampersand
-==================
+pysubshell.ampersand
+====================
 
 Run a Python command in a subshell, asynchronously.
 
@@ -8,7 +8,7 @@ Example usage
 
 .. code-block:: python
 
-    from subshell.ampersand import Ampersand
+    from pysubshell.ampersand import Ampersand
 
     with Ampersand(print, 'Spam', 'Bacon', 'Eggs') as simple_function_call:
         print(f"{simple_function_call}: Schedule simple function call...")
@@ -19,7 +19,7 @@ Example usage
             with Ampersand(eval, 'print(42)') as compact_function_call:
                 print(f"{compact_function_call}: Answer a question...")
 
-See the ``main`` routine in `<https://gitlab.com/bedhanger/mwe/-/blob/master/python/subshell/src/subshell/ampersand/impl.py>`_
+See the ``main`` routine in `<https://gitlab.com/bedhanger/mwe/-/blob/master/python/pysubshell/src/pysubshell/ampersand/impl.py>`_
 for more.
 
 In the above, all statements will be run concurrently.
@@ -38,12 +38,12 @@ Installation
 
 .. code-block:: bash
 
-    pip install subshell
+    pip install pysubshell
 
 .. code-block:: bash
 
     git clone https://gitlab.com/bedhanger/mwe.git
-    cd mwe/python/subshell
+    cd mwe/python/pysubshell
     python -m venv --system-site-packages venv
     source venv/bin/activate
     python -m build
@@ -76,4 +76,4 @@ Running the demo
 
 .. code-block:: bash
 
-    python -m subshell.ampersand
+    python -m pysubshell.ampersand

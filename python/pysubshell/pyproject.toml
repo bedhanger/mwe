@@ -3,8 +3,8 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "subshell"
-version = "2026.12.17.0"
+name = "pysubshell"
+version = "2026.12.17.1"
 authors = [
     {name = "Ann T Ropea", email = "bedhanger@gmx.de"},
 ]
@@ -14,7 +14,7 @@ license = "MIT"
 dependencies = []
 
 [project.scripts]
-ampersand = "subshell.ampersand:main"
+ampersand = "pysubshell.ampersand:main"
 
 [project.urls]
-Homepage = "https://gitlab.com/bedhanger/mwe/-/tree/master/python/subshell"
+Homepage = "https://gitlab.com/bedhanger/mwe/-/tree/master/python/pysubshell"
