@@ -1,5 +1,5 @@
-subshell
-========
+pysubshell
+==========
 
 A loose collection of things for running Python code in a subshell.
 
