@@ -15,5 +15,4 @@ Installation
 Further references
 ------------------
 
-* `pysubshell.ampersand's README
-<https://gitlab.com/bedhanger/mwe/-/blob/master/python/pysubshell/src/pysubshell/ampersand/README.rst>`_
+* `pysubshell.ampersand's README <https://gitlab.com/bedhanger/mwe/-/blob/master/python/pysubshell/src/pysubshell/ampersand/README.rst>`_
