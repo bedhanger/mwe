@@ -54,7 +54,8 @@ It is recommended to carry out the build and install steps in a `venv
 <https://docs.python.org/3/library/venv.html>`_.  This is shown in an exemplary manner in the
 snipped above that deals with building from scratch.
 
-The package is on PyPI, so a ``pip-install`` should be sufficient.
+The package is `on PyPI <https://pypi.org/project/pysubshell/>`_, so a ``pip-install``
+should be sufficient.
 
 The subshell
 ------------
